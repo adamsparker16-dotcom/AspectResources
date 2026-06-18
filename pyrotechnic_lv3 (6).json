@@ -1,0 +1,24 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:item_model",
+    "cases": [
+      {
+        "when": "minecraft:vanguard_piercer_lv1",
+        "model": "minecraft:item/vanguard_piercer_lv1"
+      },
+      {
+        "when": "minecraft:vanguard_piercer_lv2",
+        "model": "minecraft:item/vanguard_piercer_lv2"
+      },
+      {
+        "when": "minecraft:vanguard_piercer_lv3",
+        "model": "minecraft:item/vanguard_piercer_lv3"
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_sword"
+    }
+  }
+}

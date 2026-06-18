@@ -1,0 +1,36 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:item_model",
+    "cases": [
+      {
+        "when": "minecraft:solaris_cleaver_lv1",
+        "model": "minecraft:item/solaris_cleaver_lv1"
+      },
+      {
+        "when": "minecraft:solaris_cleaver_lv2",
+        "model": "minecraft:item/solaris_cleaver_lv2"
+      },
+      {
+        "when": "minecraft:solaris_cleaver_lv3",
+        "model": "minecraft:item/solaris_cleaver_lv3"
+      },
+      {
+        "when": "minecraft:umbral_reaper_lv1",
+        "model": "minecraft:item/umbral_reaper_lv1"
+      },
+      {
+        "when": "minecraft:umbral_reaper_lv2",
+        "model": "minecraft:item/umbral_reaper_lv2"
+      },
+      {
+        "when": "minecraft:umbral_reaper_lv3",
+        "model": "minecraft:item/umbral_reaper_lv3"
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/diamond_axe"
+    }
+  }
+}

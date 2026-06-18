@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:item_model",
+    "cases": [
+      {
+        "when": "minecraft:storm_blade_lv1",
+        "model": "minecraft:item/storm_blade_lv1"
+      },
+      {
+        "when": "minecraft:storm_blade_lv2",
+        "model": "minecraft:item/storm_blade_lv2"
+      },
+      {
+        "when": "minecraft:storm_blade_lv3",
+        "model": "minecraft:item/storm_blade_lv3"
+      },
+      {
+        "when": "minecraft:pyrotechnic_lv1",
+        "model": "minecraft:item/pyrotechnic_lv1"
+      },
+      {
+        "when": "minecraft:pyrotechnic_lv2",
+        "model": "minecraft:item/pyrotechnic_lv2"
+      },
+      {
+        "when": "minecraft:pyrotechnic_lv3",
+        "model": "minecraft:item/pyrotechnic_lv3"
+      },
+      {
+        "when": "minecraft:rampage_lv1",
+        "model": "minecraft:item/rampage_lv1"
+      },
+      {
+        "when": "minecraft:rampage_lv2",
+        "model": "minecraft:item/rampage_lv2"
+      },
+      {
+        "when": "minecraft:rampage_lv3",
+        "model": "minecraft:item/rampage_lv3"
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/diamond_sword"
+    }
+  }
+}
